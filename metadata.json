@@ -1,0 +1,5 @@
+{
+  "name": "Bazar Apresiasi",
+  "description": "A web application for rating stands at the SMK Negeri 1 Purbalingga Co-curricular Entrepreneurship Bazaar. It allows users to log in with their email, rate stands based on various criteria, view statistics, and works offline by syncing data when a connection is available.",
+  "requestFramePermissions": []
+}
